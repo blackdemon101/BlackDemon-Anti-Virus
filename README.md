@@ -35,10 +35,10 @@ If you find **BlackDemon AV** useful and want to support development, consider d
 
 ## 💬 Community & Contact
 
-- **Discord Server:** [https://discord.gg/S4Tk4zgsZC](https://discord.gg/S4Tk4zgsZC)
+- **Discord Server:** [https://discord.gg/Upmxtq4FFR](https://discord.gg/Upmxtq4FFR)
 - **Telegram Channel:** [@clan101_101](https://t.me/clan101_101)
-- **Developer Discord:** [@hf_4](https://discord.com/users/928117546190770176) (`<@928117546190770176>`)
-- **GitHub:** [https://github.com/Blackdemon200](https://github.com/Blackdemon200)
+- **Developer Discord:** [@fh_6](https://discord.com/users/853191291931721749) (`<@853191291931721749>`)
+- **GitHub:** [https://github.com/Blackdemon101](https://github.com/Blackdemon101)
 
 ---
 
