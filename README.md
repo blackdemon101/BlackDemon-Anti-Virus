@@ -10,13 +10,13 @@
 
 **Free. Auditable. Tamper-proof updates. On-device AI.**
 
-[![CI](https://github.com/Blackdemon200/BlackDemon-Anti-Virus/actions/workflows/ci.yml/badge.svg)](https://github.com/Blackdemon200/BlackDemon-Anti-Virus/actions/workflows/ci.yml)
+[![CI](https://github.com/blackdemon101/BlackDemon-Anti-Virus/actions/workflows/ci.yml/badge.svg)](https://github.com/blackdemon101/BlackDemon-Anti-Virus/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Built with Rust](https://img.shields.io/badge/built%20with-Rust-orange.svg)](https://www.rust-lang.org)
 [![Discord Server](https://img.shields.io/badge/Discord-Community_Server-5865F2?logo=discord&logoColor=white)](https://discord.gg/S4Tk4zgsZC)
 [![Telegram Channel](https://img.shields.io/badge/Telegram-@clan101__101-26A5E4?logo=telegram&logoColor=white)](https://t.me/clan101_101)
 [![Developer Discord](https://img.shields.io/badge/Developer-@hf__4-7289DA?logo=discord&logoColor=white)](https://discord.com/users/928117546190770176)
-[![GitHub Profile](https://img.shields.io/badge/GitHub-Blackdemon200-181717?logo=github&logoColor=white)](https://github.com/Blackdemon200)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Blackdemon200-181717?logo=github&logoColor=white)](https://github.com/blackdemon101)
 
 <br/>
 
